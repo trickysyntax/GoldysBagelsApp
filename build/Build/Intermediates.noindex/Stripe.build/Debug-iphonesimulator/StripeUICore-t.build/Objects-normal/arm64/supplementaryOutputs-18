@@ -1,0 +1,51 @@
+{
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Controls/OneTimeCodeTextFieldRepresentable.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/OneTimeCodeTextFieldRepresentable.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/OneTimeCodeTextFieldRepresentable.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/OneTimeCodeTextFieldRepresentable.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/OneTimeCodeTextFieldRepresentable.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/OneTimeCodeTextFieldRepresentable.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Elements/Checkbox/CheckboxButton.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/CheckboxButton.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/CheckboxButton.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/CheckboxButton.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/CheckboxButton.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/CheckboxButton.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Elements/Checkbox/CheckboxElement.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/CheckboxElement.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/CheckboxElement.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/CheckboxElement.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/CheckboxElement.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/CheckboxElement.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Elements/ContainerElement.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/ContainerElement.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/ContainerElement.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/ContainerElement.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/ContainerElement.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/ContainerElement.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Elements/DropdownFieldElement.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/DropdownFieldElement.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/DropdownFieldElement.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/DropdownFieldElement.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/DropdownFieldElement.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/DropdownFieldElement.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Elements/Element.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/Element.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/Element.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/Element.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/Element.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/Element.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Elements/ElementsUI.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/ElementsUI.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/ElementsUI.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/ElementsUI.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/ElementsUI.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/ElementsUI.swiftdeps"
+  }
+}

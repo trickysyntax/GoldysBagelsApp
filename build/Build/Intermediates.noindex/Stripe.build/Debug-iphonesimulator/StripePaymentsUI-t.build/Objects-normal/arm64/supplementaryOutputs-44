@@ -1,0 +1,37 @@
+{
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripePaymentsUI/StripePaymentsUI/Source/Internal/UI/Views/Inputs/Card/STPCardExpiryInputTextFieldFormatter.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardExpiryInputTextFieldFormatter.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardExpiryInputTextFieldFormatter.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardExpiryInputTextFieldFormatter.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardExpiryInputTextFieldFormatter.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardExpiryInputTextFieldFormatter.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripePaymentsUI/StripePaymentsUI/Source/Internal/UI/Views/Inputs/Card/STPCardExpiryInputTextFieldValidator.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardExpiryInputTextFieldValidator.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardExpiryInputTextFieldValidator.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardExpiryInputTextFieldValidator.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardExpiryInputTextFieldValidator.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardExpiryInputTextFieldValidator.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripePaymentsUI/StripePaymentsUI/Source/Internal/UI/Views/Inputs/Card/STPCardNumberInputTextField.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardNumberInputTextField.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardNumberInputTextField.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardNumberInputTextField.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardNumberInputTextField.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardNumberInputTextField.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripePaymentsUI/StripePaymentsUI/Source/Internal/UI/Views/Inputs/Card/STPCardNumberInputTextFieldFormatter.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardNumberInputTextFieldFormatter.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardNumberInputTextFieldFormatter.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardNumberInputTextFieldFormatter.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardNumberInputTextFieldFormatter.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardNumberInputTextFieldFormatter.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripePaymentsUI/StripePaymentsUI/Source/Internal/UI/Views/Inputs/Card/STPCardNumberInputTextFieldValidator.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardNumberInputTextFieldValidator.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardNumberInputTextFieldValidator.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardNumberInputTextFieldValidator.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardNumberInputTextFieldValidator.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCardNumberInputTextFieldValidator.swiftdeps"
+  }
+}

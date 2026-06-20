@@ -1,0 +1,51 @@
+{
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Elements/TextField/TextFieldView.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/TextFieldView.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/TextFieldView.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/TextFieldView.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/TextFieldView.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/TextFieldView.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Elements/TextOrDropdownElement.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/TextOrDropdownElement.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/TextOrDropdownElement.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/TextOrDropdownElement.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/TextOrDropdownElement.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/TextOrDropdownElement.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Events.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/Events.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/Events.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/Events.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/Events.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/Events.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Helpers/CompatibleColor.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/CompatibleColor.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/CompatibleColor.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/CompatibleColor.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/CompatibleColor.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/CompatibleColor.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Helpers/ImageMaker.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/ImageMaker.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/ImageMaker.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/ImageMaker.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/ImageMaker.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/ImageMaker.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Helpers/InputFormColors.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/InputFormColors.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/InputFormColors.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/InputFormColors.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/InputFormColors.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/InputFormColors.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Helpers/LiquidGlassHelpers.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/LiquidGlassHelpers.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/LiquidGlassHelpers.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/LiquidGlassHelpers.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/LiquidGlassHelpers.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/LiquidGlassHelpers.swiftdeps"
+  }
+}

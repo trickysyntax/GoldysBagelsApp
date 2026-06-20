@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>logFormatVersion</key>
+	<integer>13</integer>
+	<key>logs</key>
+	<dict>
+		<key>20E2B8F5-3C88-4FDC-B2F5-6D1CFB17ABD4</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>20E2B8F5-3C88-4FDC-B2F5-6D1CFB17ABD4.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>GoldysBagels project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>GoldysBagels</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project GoldysBagels with scheme GoldysBagels</string>
+			<key>timeStartedRecording</key>
+			<real>803674592.43970597</real>
+			<key>timeStoppedRecording</key>
+			<real>803674594.43152404</real>
+			<key>title</key>
+			<string>Building project GoldysBagels with scheme GoldysBagels</string>
+			<key>uniqueIdentifier</key>
+			<string>20E2B8F5-3C88-4FDC-B2F5-6D1CFB17ABD4</string>
+		</dict>
+		<key>2FA01E8E-0947-458D-964D-C7DB15D699FF</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>2FA01E8E-0947-458D-964D-C7DB15D699FF.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>E</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>2</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>GoldysBagels project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>GoldysBagels</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project GoldysBagels with scheme GoldysBagels</string>
+			<key>timeStartedRecording</key>
+			<real>803674544.02040195</real>
+			<key>timeStoppedRecording</key>
+			<real>803674563.61201799</real>
+			<key>title</key>
+			<string>Building project GoldysBagels with scheme GoldysBagels</string>
+			<key>uniqueIdentifier</key>
+			<string>2FA01E8E-0947-458D-964D-C7DB15D699FF</string>
+		</dict>
+		<key>777EEEFB-C1C1-423C-BE69-ADB344846812</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>777EEEFB-C1C1-423C-BE69-ADB344846812.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>E</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>2</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>GoldysBagels project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>GoldysBagels</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project GoldysBagels with scheme GoldysBagels</string>
+			<key>timeStartedRecording</key>
+			<real>803674568.60419405</real>
+			<key>timeStoppedRecording</key>
+			<real>803674570.35211504</real>
+			<key>title</key>
+			<string>Building project GoldysBagels with scheme GoldysBagels</string>
+			<key>uniqueIdentifier</key>
+			<string>777EEEFB-C1C1-423C-BE69-ADB344846812</string>
+		</dict>
+		<key>DE3A178C-5A8C-42B5-A6D4-2BBA792DD8F9</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>DE3A178C-5A8C-42B5-A6D4-2BBA792DD8F9.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>E</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>1</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>GoldysBagels project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>GoldysBagels</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project GoldysBagels with scheme GoldysBagels</string>
+			<key>timeStartedRecording</key>
+			<real>803674580.22572505</real>
+			<key>timeStoppedRecording</key>
+			<real>803674581.55782998</real>
+			<key>title</key>
+			<string>Building project GoldysBagels with scheme GoldysBagels</string>
+			<key>uniqueIdentifier</key>
+			<string>DE3A178C-5A8C-42B5-A6D4-2BBA792DD8F9</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

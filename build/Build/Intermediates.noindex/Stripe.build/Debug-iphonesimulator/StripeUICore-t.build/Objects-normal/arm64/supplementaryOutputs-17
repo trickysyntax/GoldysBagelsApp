@@ -1,0 +1,51 @@
+{
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Categories/UIView+StripeUICore.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/UIView+StripeUICore.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/UIView+StripeUICore.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/UIView+StripeUICore.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/UIView+StripeUICore.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/UIView+StripeUICore.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Categories/UIViewController+StripeUICore.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/UIViewController+StripeUICore.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/UIViewController+StripeUICore.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/UIViewController+StripeUICore.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/UIViewController+StripeUICore.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/UIViewController+StripeUICore.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Categories/UIWindow+StripeUICore.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/UIWindow+StripeUICore.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/UIWindow+StripeUICore.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/UIWindow+StripeUICore.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/UIWindow+StripeUICore.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/UIWindow+StripeUICore.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Controls/ActivityIndicator.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/ActivityIndicator.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/ActivityIndicator.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/ActivityIndicator.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/ActivityIndicator.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/ActivityIndicator.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Controls/Button.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/Button.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/Button.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/Button.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/Button.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/Button.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Controls/OneTimeCodeTextField-TextStorage.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/OneTimeCodeTextField-TextStorage.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/OneTimeCodeTextField-TextStorage.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/OneTimeCodeTextField-TextStorage.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/OneTimeCodeTextField-TextStorage.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/OneTimeCodeTextField-TextStorage.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeUICore/StripeUICore/Source/Controls/OneTimeCodeTextField.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/OneTimeCodeTextField.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/OneTimeCodeTextField.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/OneTimeCodeTextField.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/OneTimeCodeTextField.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeUICore-t.build/Objects-normal/arm64/OneTimeCodeTextField.swiftdeps"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripePaymentsUI/StripePaymentsUI/Source/Helpers/STPCBCController.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCBCController.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCBCController.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCBCController.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCBCController.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPCBCController.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripePaymentsUI/StripePaymentsUI/Source/Helpers/STPImageLibrary.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPImageLibrary.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPImageLibrary.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPImageLibrary.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPImageLibrary.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPImageLibrary.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripePaymentsUI/StripePaymentsUI/Source/Helpers/STPLocalizedString.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPLocalizedString.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPLocalizedString.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPLocalizedString.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPLocalizedString.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPLocalizedString.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripePaymentsUI/StripePaymentsUI/Source/Helpers/STPPhoneNumberValidator.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPPhoneNumberValidator.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPPhoneNumberValidator.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPPhoneNumberValidator.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPPhoneNumberValidator.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPPhoneNumberValidator.swiftdeps"
+  },
+  "/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripePaymentsUI/StripePaymentsUI/Source/Helpers/STPPostalCodeValidator.swift" : {
+    "const-values" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPPostalCodeValidator.swiftconstvalues",
+    "dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPPostalCodeValidator.d",
+    "diagnostics" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPPostalCodeValidator.dia",
+    "object" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPPostalCodeValidator.o",
+    "swift-dependencies" : "/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripePaymentsUI-t.build/Objects-normal/arm64/STPPostalCodeValidator.swiftdeps"
+  }
+}

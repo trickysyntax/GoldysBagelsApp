@@ -1,0 +1,87 @@
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/Build/Intermediates.noindex/Stripe.build/Debug-iphonesimulator/StripeCore-t.build/DerivedSources/resource_bundle_accessor.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/API\ Bindings/Models/EmptyResponse.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/API\ Bindings/Models/StripeFile.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/API\ Bindings/STPAPIClient+FileUpload.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/API\ Bindings/STPAPIClient.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/API\ Bindings/STPAppInfo.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/API\ Bindings/STPClientAttributionMetadata.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/API\ Bindings/STPMultipartFormDataEncoder.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/API\ Bindings/STPMultipartFormDataPart.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/API\ Bindings/StripeAPI.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/API\ Bindings/StripeAPIConfiguration+Version.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/API\ Bindings/StripeAPIConfiguration.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/API\ Bindings/StripeError.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/API\ Bindings/StripeServiceError.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Analytics/Analytic.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Analytics/AnalyticLoggableError.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Analytics/AnalyticLoggableErrorV2.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Analytics/AnalyticsClientV2.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Analytics/AnalyticsHelper.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Analytics/Eventing/Notification+Stripe.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Analytics/Eventing/STPAnalyticsEventTranslator.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Analytics/NetworkDetector.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Analytics/PluginDetector.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Analytics/STPAnalyticEvent.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Analytics/STPAnalyticsClient+Error.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Analytics/STPAnalyticsClient.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Attestation/AppAttestService.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Attestation/StripeAttest.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Attestation/StripeAttestBackend.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Categories/Decimal+StripeCore.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Categories/Dictionary+Stripe.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Categories/Enums+CustomStringConvertible.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Categories/Locale+StripeCore.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Categories/NSArray+Stripe.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Categories/NSBundle+Stripe_AppName.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Categories/NSCharacterSet+StripeCore.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Categories/NSError+Stripe.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Categories/NSError+StripeCore.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Categories/NSMutableURLRequest+Stripe.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Categories/NSURLComponents+Stripe.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Categories/String+StripeCore.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Categories/UIImage+StripeCore.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Coder/StripeCodable.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Coder/StripeJSONDecoder.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Coder/StripeJSONEncoder.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Coder/StripeJSONShared.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Coder/UnknownFields.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Connections\ Bindings/AvailableIncentives.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Connections\ Bindings/BillingAddress.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Connections\ Bindings/ElementsSessionContext.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Connections\ Bindings/FinancialConnectionsConsumer.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Connections\ Bindings/FinancialConnectionsEvent.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Connections\ Bindings/FinancialConnectionsLinkedBank.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Connections\ Bindings/FinancialConnectionsSDKInterface.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Connections\ Bindings/FinancialConnectionsSDKResult.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Connections\ Bindings/FinancialConnectionsStyle.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Connections\ Bindings/HostedAuthUrlBuilder.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Connections\ Bindings/InstantDebitsLinkedBank.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Connections\ Bindings/LinkBankPaymentMethod.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Connections\ Bindings/LinkConsumerIncentive.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Connections\ Bindings/LinkMode.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Connections\ Bindings/PrefillDetails.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Helpers/Async.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Helpers/BundleLocatorProtocol.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Helpers/FileDownloader.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Helpers/InstallMethod.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Helpers/KeyedEncodingContainer+Extensions.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Helpers/PaymentsSDKVariant.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Helpers/Result+Extensions.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Helpers/STPAssert.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Helpers/STPDeviceUtils.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Helpers/STPDispatchFunctions.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Helpers/STPError.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Helpers/STPNumericStringValidator.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Helpers/STPURLCallbackHandler.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Helpers/ServerErrorMapper.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Helpers/StripeCoreBundleLocator.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Helpers/URLEncoder.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Helpers/URLSession+Retry.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Localization/STPLocalizationUtils.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Localization/STPLocalizedString.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Localization/String+Localized.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Telemetry/FraudDetectionData.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Telemetry/STPTelemetryClient.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/Telemetry/UserDefaults+PaymentsCore.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/UI/UIActivityIndicatorView+Stripe.swift
+/Users/josh/GoldysBagels/GoldysBagelsApp/build/SourcePackages/checkouts/stripe-ios/StripeCore/StripeCore/Source/UI/UIFont+Stripe.swift
