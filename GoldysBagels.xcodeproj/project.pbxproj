@@ -1,0 +1,422 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		19CF1DFAD16F7216D84C56C5 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2B4F9958FD3DF7BF3C9B933 /* SplashView.swift */; };
+		1A8E441EDC2B2977E3DFFAA7 /* goldys-sticker.png in Resources */ = {isa = PBXBuildFile; fileRef = E10E42EDDF824EA2EF445A88 /* goldys-sticker.png */; };
+		1B46CFDF9F280A9692934EBD /* StripePaymentSheet in Frameworks */ = {isa = PBXBuildFile; productRef = 4D4C5052DCBA0CB961678E72 /* StripePaymentSheet */; };
+		288A39581D2E72B3C0E33B73 /* AccountManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D4C5B59A13F34941AC0D826 /* AccountManager.swift */; };
+		31FBA63544389CE499A6C056 /* StripeApplePay in Frameworks */ = {isa = PBXBuildFile; productRef = A20F7C985DAAC752C8D61659 /* StripeApplePay */; };
+		51237CEEB761AF01ECE0680D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE4B954C493A579B4752ABAE /* ContentView.swift */; };
+		597A566B9721533A399496B9 /* PushNotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5F3DBB4A6BDEF5D8565F4CB /* PushNotificationManager.swift */; };
+		60A05B6392CCD9D6901BA007 /* BagelFont.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6706D506EA182C3BE7D269E3 /* BagelFont.swift */; };
+		62C25FE85408A4D19A1C9240 /* OrderConfirmationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B65A0059C63F8083BD61A1A /* OrderConfirmationView.swift */; };
+		7F9538C6889AB35BE4A73F3C /* GoldysBagelsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79628564606DA5DC4815B0ED /* GoldysBagelsApp.swift */; };
+		8A6D034A77C3CC307DB25B9D /* GoldysBagels.icon in Resources */ = {isa = PBXBuildFile; fileRef = EF32FC1821D3FB68E2C66502 /* GoldysBagels.icon */; };
+		8D33D0274657DC89EABA5800 /* CheckoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C5E6046543A82B52FDCCF3 /* CheckoutView.swift */; };
+		8D9260386FC29990D9D18EBE /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6916383288FE6A099B84DF2E /* APIClient.swift */; };
+		979223B1664FC2F5F99C59D9 /* gb-shaded.png in Resources */ = {isa = PBXBuildFile; fileRef = 753FE7B4F122A144A22DF861 /* gb-shaded.png */; };
+		B82936FB1A6147EF94FBC4FD /* MenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EB31A28AEA97E8B4C6B7E6B /* MenuView.swift */; };
+		BCA07B558F4EE86CC1B4D250 /* OrderStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 682F2CCE68A0F5F419D8B7B5 /* OrderStore.swift */; };
+		E6B6A4600B831A49F2E24EBD /* OrderHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84B8483D0F946204030AB2B3 /* OrderHistoryView.swift */; };
+		EA997B79CA64C172584C5BEE /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75CE6AE7CF76FAB17F4AE77E /* Models.swift */; };
+		F83E8093E17C4C65D0624A39 /* YoungSerif-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0EFAED1F365CC6126543A095 /* YoungSerif-Regular.ttf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0EFAED1F365CC6126543A095 /* YoungSerif-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "YoungSerif-Regular.ttf"; sourceTree = "<group>"; };
+		149D8D42EC09259191BE4CFD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		1EB31A28AEA97E8B4C6B7E6B /* MenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuView.swift; sourceTree = "<group>"; };
+		5AF50B837AEB6A12FC219580 /* GoldysBagels.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GoldysBagels.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6706D506EA182C3BE7D269E3 /* BagelFont.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BagelFont.swift; sourceTree = "<group>"; };
+		682F2CCE68A0F5F419D8B7B5 /* OrderStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderStore.swift; sourceTree = "<group>"; };
+		6916383288FE6A099B84DF2E /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		6D4C5B59A13F34941AC0D826 /* AccountManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountManager.swift; sourceTree = "<group>"; };
+		753FE7B4F122A144A22DF861 /* gb-shaded.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "gb-shaded.png"; sourceTree = "<group>"; };
+		75CE6AE7CF76FAB17F4AE77E /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		79628564606DA5DC4815B0ED /* GoldysBagelsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoldysBagelsApp.swift; sourceTree = "<group>"; };
+		7B65A0059C63F8083BD61A1A /* OrderConfirmationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderConfirmationView.swift; sourceTree = "<group>"; };
+		84B8483D0F946204030AB2B3 /* OrderHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderHistoryView.swift; sourceTree = "<group>"; };
+		A2B4F9958FD3DF7BF3C9B933 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		D5F3DBB4A6BDEF5D8565F4CB /* PushNotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushNotificationManager.swift; sourceTree = "<group>"; };
+		D6E850B959A4540A1FA1DCAF /* GoldysBagels.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GoldysBagels.entitlements; sourceTree = "<group>"; };
+		D8C5E6046543A82B52FDCCF3 /* CheckoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckoutView.swift; sourceTree = "<group>"; };
+		E10E42EDDF824EA2EF445A88 /* goldys-sticker.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "goldys-sticker.png"; sourceTree = "<group>"; };
+		EE4B954C493A579B4752ABAE /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		EF32FC1821D3FB68E2C66502 /* GoldysBagels.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = GoldysBagels.icon; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3FB989ED22865240E19AF1D4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B46CFDF9F280A9692934EBD /* StripePaymentSheet in Frameworks */,
+				31FBA63544389CE499A6C056 /* StripeApplePay in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4FB0053785A79E44F3E6F5BF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5AF50B837AEB6A12FC219580 /* GoldysBagels.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6020D05D7AFACB875B9F75E0 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				6D4C5B59A13F34941AC0D826 /* AccountManager.swift */,
+				6916383288FE6A099B84DF2E /* APIClient.swift */,
+				6706D506EA182C3BE7D269E3 /* BagelFont.swift */,
+				D8C5E6046543A82B52FDCCF3 /* CheckoutView.swift */,
+				EE4B954C493A579B4752ABAE /* ContentView.swift */,
+				753FE7B4F122A144A22DF861 /* gb-shaded.png */,
+				E10E42EDDF824EA2EF445A88 /* goldys-sticker.png */,
+				D6E850B959A4540A1FA1DCAF /* GoldysBagels.entitlements */,
+				79628564606DA5DC4815B0ED /* GoldysBagelsApp.swift */,
+				149D8D42EC09259191BE4CFD /* Info.plist */,
+				1EB31A28AEA97E8B4C6B7E6B /* MenuView.swift */,
+				75CE6AE7CF76FAB17F4AE77E /* Models.swift */,
+				7B65A0059C63F8083BD61A1A /* OrderConfirmationView.swift */,
+				84B8483D0F946204030AB2B3 /* OrderHistoryView.swift */,
+				682F2CCE68A0F5F419D8B7B5 /* OrderStore.swift */,
+				D5F3DBB4A6BDEF5D8565F4CB /* PushNotificationManager.swift */,
+				A2B4F9958FD3DF7BF3C9B933 /* SplashView.swift */,
+				0EFAED1F365CC6126543A095 /* YoungSerif-Regular.ttf */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		DC0A4A6A026BED970A078AF0 = {
+			isa = PBXGroup;
+			children = (
+				EF32FC1821D3FB68E2C66502 /* GoldysBagels.icon */,
+				6020D05D7AFACB875B9F75E0 /* Sources */,
+				4FB0053785A79E44F3E6F5BF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		984E821C71788A75B922C182 /* GoldysBagels */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3B7658A51551ACA6ECF1EDAF /* Build configuration list for PBXNativeTarget "GoldysBagels" */;
+			buildPhases = (
+				E986801B98C8C39DB8D1D1F3 /* Sources */,
+				F179A16B22F115A56299940F /* Resources */,
+				3FB989ED22865240E19AF1D4 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GoldysBagels;
+			packageProductDependencies = (
+				4D4C5052DCBA0CB961678E72 /* StripePaymentSheet */,
+				A20F7C985DAAC752C8D61659 /* StripeApplePay */,
+			);
+			productName = GoldysBagels;
+			productReference = 5AF50B837AEB6A12FC219580 /* GoldysBagels.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CEC69614712332B511886AE4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					984E821C71788A75B922C182 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = C718F59B698DBC3F381555EE /* Build configuration list for PBXProject "GoldysBagels" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = DC0A4A6A026BED970A078AF0;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				7F65A598504318BD12E7C73E /* XCRemoteSwiftPackageReference "stripe-ios" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4FB0053785A79E44F3E6F5BF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				984E821C71788A75B922C182 /* GoldysBagels */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F179A16B22F115A56299940F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A6D034A77C3CC307DB25B9D /* GoldysBagels.icon in Resources */,
+				F83E8093E17C4C65D0624A39 /* YoungSerif-Regular.ttf in Resources */,
+				979223B1664FC2F5F99C59D9 /* gb-shaded.png in Resources */,
+				1A8E441EDC2B2977E3DFFAA7 /* goldys-sticker.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E986801B98C8C39DB8D1D1F3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D9260386FC29990D9D18EBE /* APIClient.swift in Sources */,
+				288A39581D2E72B3C0E33B73 /* AccountManager.swift in Sources */,
+				60A05B6392CCD9D6901BA007 /* BagelFont.swift in Sources */,
+				8D33D0274657DC89EABA5800 /* CheckoutView.swift in Sources */,
+				51237CEEB761AF01ECE0680D /* ContentView.swift in Sources */,
+				7F9538C6889AB35BE4A73F3C /* GoldysBagelsApp.swift in Sources */,
+				B82936FB1A6147EF94FBC4FD /* MenuView.swift in Sources */,
+				EA997B79CA64C172584C5BEE /* Models.swift in Sources */,
+				62C25FE85408A4D19A1C9240 /* OrderConfirmationView.swift in Sources */,
+				E6B6A4600B831A49F2E24EBD /* OrderHistoryView.swift in Sources */,
+				BCA07B558F4EE86CC1B4D250 /* OrderStore.swift in Sources */,
+				597A566B9721533A399496B9 /* PushNotificationManager.swift in Sources */,
+				19CF1DFAD16F7216D84C56C5 /* SplashView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		250CFB491ACC85A742771C01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = GoldysBagels;
+				CODE_SIGN_ENTITLEMENTS = Sources/GoldysBagels.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = FG73LYV937;
+				INFOPLIST_FILE = Sources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.goldysbagels.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9D6845C8EE817E2B16B83FD2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = FG73LYV937;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		CE56DF6A5A83BF7E617CAD41 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = GoldysBagels;
+				CODE_SIGN_ENTITLEMENTS = Sources/GoldysBagels.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = FG73LYV937;
+				INFOPLIST_FILE = Sources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.goldysbagels.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EF7CB2164664F25EF52CA175 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = FG73LYV937;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3B7658A51551ACA6ECF1EDAF /* Build configuration list for PBXNativeTarget "GoldysBagels" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				250CFB491ACC85A742771C01 /* Debug */,
+				CE56DF6A5A83BF7E617CAD41 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C718F59B698DBC3F381555EE /* Build configuration list for PBXProject "GoldysBagels" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EF7CB2164664F25EF52CA175 /* Debug */,
+				9D6845C8EE817E2B16B83FD2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		7F65A598504318BD12E7C73E /* XCRemoteSwiftPackageReference "stripe-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/stripe/stripe-ios.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 24.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4D4C5052DCBA0CB961678E72 /* StripePaymentSheet */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7F65A598504318BD12E7C73E /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripePaymentSheet;
+		};
+		A20F7C985DAAC752C8D61659 /* StripeApplePay */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7F65A598504318BD12E7C73E /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripeApplePay;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = CEC69614712332B511886AE4 /* Project object */;
+}
